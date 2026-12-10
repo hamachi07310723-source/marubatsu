@@ -8,12 +8,17 @@ f = "f"
 g = "g"
 h = "h"
 i = "i"
+
 print("先行が◯のまるバツゲームです")
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+
+def board():
+    print(" " + a + " | " + b +" | " + c)
+    print("---+---+---")
+    print(" " + d + " | " + e +" | " + f)
+    print("---+---+---")
+    print(" " + g + " | " + h +" | " + i)
+
+board()
 
 #空白のマスにし直す
 a = " "
@@ -60,487 +65,298 @@ while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
         i = "◯"
         break
 
-
-
-
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+board()
 
 ##ターン2
-k = "k"
-while k != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j:
-    k =input("×の番です。置きたい場所を選んでください。")
-    if k == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j =input("×の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "×"
         break
-    elif k == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "×"
         break
-    elif k == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "×"
         break
-    elif k == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "×"
         break
-    elif k == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "×"
         break
-    elif k == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "×"
         break
-    elif k == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "×"
         break
-    elif k == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "×"
         break
-    elif k == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "×"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+board()
 
 ##ターン3
-l = "l"
-while l != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j or k:
-    l =input("◯の番です。置きたい場所を選んでください。")
-    if l == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j =input("◯の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "◯"
         break
-    elif l == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "◯"
         break
-    elif l == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "◯"
         break
-    elif l == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "◯"
         break
-    elif l == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "◯"
         break
-    elif l == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "◯"
         break
-    elif l == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "◯"
         break
-    elif l == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "◯"
         break
-    elif l == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "◯"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+board()
 
 ##ターン4
-m = "m"
-while m != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j or k or l:
-    m = input("×の番です。置きたい場所を選んでください。")
-    if m == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j = input("×の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "×"
         break
-    elif m == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "×"
         break
-    elif m == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "×"
         break
-    elif m == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "×"
         break
-    elif m == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "×"
         break
-    elif m == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "×"
         break
-    elif m == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "×"
         break
-    elif m == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "×"
         break
-    elif m == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "×"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+board()
 
 ##ターン5
-n = "n"
-while n != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j or k or l or m:
-    n =input("◯の番です。置きたい場所を選んでください。")
-    if n == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j =input("◯の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "◯"
         break
-    elif n == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "◯"
         break
-    elif n == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "◯"
         break
-    elif n == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "◯"
         break
-    elif n == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "◯"
         break
-    elif n == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "◯"
         break
-    elif n == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "◯"
         break
-    elif n == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "◯"
         break
-    elif n == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "◯"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+board()
 
 
 #勝利判定
-if a == "◯" and b == "◯" and c == "◯":
-    print("◯の勝ち！")
-    exit()
+def judge_maru():
+    if a == b == c == "◯" or d == e == f == "◯" or g == h == i == "◯" or a == d == g == "◯" or b == e == h == "◯" or c == f == i == "◯" or a == e == i == "◯" or c == e == g == "◯":
+        print("◯の勝ち！")
+        exit()
 
-if d == "◯" and e == "◯" and f == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if g == "◯" and h == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if a == "◯" and d == "◯" and g == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if b == "◯" and e == "◯" and h == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if c == "◯" and f == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if a == "◯" and e == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if c == "◯" and e == "◯" and g == "◯":
-    print("◯の勝ち！")
-    exit()
-
+judge_maru()
 
 ##ターン6
-o = "o"
-while o != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j or k or l or m or n:
-    o =input("×の番です。置きたい場所を選んでください。")
-    if o == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j =input("×の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "×"
         break
-    elif o == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "×"
         break
-    elif o == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "×"
         break
-    elif o == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "×"
         break
-    elif o == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "×"
         break
-    elif o == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "×"
         break
-    elif o == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "×"
         break
-    elif o == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "×"
         break
-    elif o == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "×"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+board()
 
 #勝利判定
-if a == "×" and b == "×" and c == "×":
-    print("×の勝ち！")
-    exit()
+def judge_batsu():
+    if a == b == c == "×" or d == e == f == "×" or g == h == i == "×" or a == d == g == "×" or b == e == h == "×" or c == f == i == "×" or a == e == i == "×" or c == e == g == "×":
+        print("×の勝ち！")
+        exit()
 
-if d == "×" and e == "×" and f == "×":
-    print("×の勝ち！")
-    exit()
-
-if g == "×" and h == "×" and i == "×":
-    print("×の勝ち！")
-    exit()
-
-if a == "×" and d == "×" and g == "×":
-    print("×の勝ち！")
-    exit()
-
-if b == "×" and e == "×" and h == "×":
-    print("×の勝ち！")
-    exit()
-
-if c == "×" and f == "×" and i == "×":
-    print("×の勝ち！")
-    exit()
-
-if a == "×" and e == "×" and i == "×":
-    print("×の勝ち！")
-    exit()
-
-if c == "×" and e == "×" and g == "×":
-    print("×の勝ち！")
-    exit()
-
+judge_batsu()
 
 ##ターン7
-p = "p"
-while p != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j or k or l or m or n or o:
-    p =input("◯の番です。置きたい場所を選んでください。")
-    if p == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j =input("◯の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "◯"
         break
-    elif p == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "◯"
         break
-    elif p == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "◯"
         break
-    elif p == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "◯"
         break
-    elif p == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "◯"
         break
-    elif p == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "◯"
         break
-    elif p == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "◯"
         break
-    elif p == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "◯"
         break
-    elif p == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "◯"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
+board()
 
 #勝利判定
-if a == "◯" and b == "◯" and c == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if d == "◯" and e == "◯" and f == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if g == "◯" and h == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if a == "◯" and d == "◯" and g == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if b == "◯" and e == "◯" and h == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if c == "◯" and f == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if a == "◯" and e == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if c == "◯" and e == "◯" and g == "◯":
-    print("◯の勝ち！")
-    exit()
+judge_maru()
 
 
 ##ターン8
-q = "q"
-while q != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j or k or l or m or n or o or p:
-    q =input("×の番です。置きたい場所を選んでください。")
-    if q == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j =input("×の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "×"
         break
-    elif q == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "×"
         break
-    elif q == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "×"
         break
-    elif q == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "×"
         break
-    elif q == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "×"
         break
-    elif q == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "×"
         break
-    elif q == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "×"
         break
-    elif q == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "×"
         break
-    elif q == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "×"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
-
+board()
 #勝利判定
-if a == "×" and b == "×" and c == "×":
-    print("×の勝ち！")
-    exit()
-
-if d == "×" and e == "×" and f == "×":
-    print("×の勝ち！")
-    exit()
-
-if g == "×" and h == "×" and i == "×":
-    print("×の勝ち！")
-    exit()
-
-if a == "×" and d == "×" and g == "×":
-    print("×の勝ち！")
-    exit()
-
-if b == "×" and e == "×" and h == "×":
-    print("×の勝ち！")
-    exit()
-
-if c == "×" and f == "×" and i == "×":
-    print("×の勝ち！")
-    exit()
-
-if a == "×" and e == "×" and i == "×":
-    print("×の勝ち！")
-    exit()
-
-if c == "×" and e == "×" and g == "×":
-    print("×の勝ち！")
-    exit()
+judge_batsu()
 
 
 ##ターン9
-r = "r"
-while r != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i" or j or k or l or m or n or o or p or q:
-    r =input("◯の番です。置きたい場所を選んでください。")
-    if r == "a" and a == " ":
+while j != "a" or "b" or "c" or "d" or "e" or "f" or "g" or "h" or "i":
+    j =input("◯の番です。置きたい場所を選んでください。")
+    if j == "a" and a == " ":
         a = "◯"
         break
-    elif r == "b" and b ==" ":
+    elif j == "b" and b ==" ":
         b = "◯"
         break
-    elif r == "c" and c ==" ":
+    elif j == "c" and c ==" ":
         c = "◯"
         break
-    elif r == "d" and d ==" ":
+    elif j == "d" and d ==" ":
         d = "◯"
         break
-    elif r == "e" and e ==" ":
+    elif j == "e" and e ==" ":
         e = "◯"
         break
-    elif r == "f" and f ==" ":
+    elif j == "f" and f ==" ":
         f = "◯"
         break
-    elif r == "g" and g ==" ":
+    elif j == "g" and g ==" ":
         g = "◯"
         break
-    elif r == "h" and h ==" ":
+    elif j == "h" and h ==" ":
         h = "◯"
         break
-    elif r == "i" and i ==" ":
+    elif j == "i" and i ==" ":
         i = "◯"
         break
 
-print(" " + a + " | " + b +" | " + c)
-print("---+---+---")
-print(" " + d + " | " + e +" | " + f)
-print("---+---+---")
-print(" " + g + " | " + h +" | " + i)
-
+board()
 
 
 #勝利判定
-if a == "◯" and b == "◯" and c == "◯":
-    print("◯の勝ち！")
-    exit()
+judge_maru()
 
-if d == "◯" and e == "◯" and f == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if g == "◯" and h == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if a == "◯" and d == "◯" and g == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if b == "◯" and e == "◯" and h == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if c == "◯" and f == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if a == "◯" and e == "◯" and i == "◯":
-    print("◯の勝ち！")
-    exit()
-
-if c == "◯" and e == "◯" and g == "◯":
-    print("◯の勝ち！")
-    exit()
+pint("引き分けやね")
